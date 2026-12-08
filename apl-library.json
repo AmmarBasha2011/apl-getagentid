@@ -1,0 +1,20 @@
+{
+  "name": "getagentid",
+  "package": "getagentid",
+  "version": "1.0.0",
+  "title": "مكتبة getagentid للغة APL",
+  "description": "مكتبة agentid للغة APL. كلمات عربية للغة APL تلف حزمة agentid.",
+  "entry": "getagentid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "getagentid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "getagentid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-getagentid"
+}
